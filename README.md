@@ -6,5 +6,6 @@ My personal [Ghostty](https://ghostty.org) terminal config.
 
 ```sh
 mkdir -p ~/.config/ghostty
-ln -s "$PWD/config" ~/.config/ghostty/config
+git clone https://github.com/KyleQ1/ghostty-config
+mv ghostty-config/config ~/.config/ghostty/
 ```
